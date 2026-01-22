@@ -18,7 +18,7 @@ resource "aws_iam_role" "secrets_reader_role" {
 
 resource "aws_iam_policy" "secrets_read_policy" {
   name        = "secrets-read-dnb-prefix"
-  description = "Allow read access to secrets starting with dnb/"
+  description = "Allow read access to secrets starting with dnb/*"
 
   policy = jsonencode({
     Version = "2012-10-17"
