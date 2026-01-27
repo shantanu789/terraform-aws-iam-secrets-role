@@ -1,0 +1,25 @@
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform variable files (secrets)
+*.tfvars
+*.tfvars.json
+
+
+# AWS credentials & config
+.aws/
+credentials
+config
+
+# Logs
+*.log
+
